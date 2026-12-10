@@ -148,6 +148,7 @@ with _core:
     from .farthest_point_sampling import farthest_point_sampling
     from .spectral_clustering import spectral_clustering
     from .spectral_cubature import spectral_cubature
+    from .optimize_cubature import optimize_cubature
 
     # Sparse meshless models (Faure et al. 2011) -- material-aware sparse LBS.
     from .compliance_graph import compliance_graph
