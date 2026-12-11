@@ -6,6 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 While the version stays below `1.0`, the public API may change in any release.
 
+## [Unreleased]
+
+### Added
+
+- **`optimize_cubature`** — optimized cubature for reduced elastic forces
+  (An, Kim and James, *Optimizing Cubature for Efficient Integration of
+  Subspace Deformations*, SIGGRAPH Asia 2008): greedy element selection
+  against the NNLS residual (Algorithm 1), per-pose force normalization
+  (eq. 12), optional subset training (section 5.4). Works with any per-element
+  stress `gradient_F(F, mu, lam)` from `simkit.energies`. Training poses are
+  given (`z`, e.g. projected snapshots) or drawn from a modal basis'
+  frequencies. Ported from Rahim's implementation (GitHub rahim620).
+
 ## [0.1.10] - 2026-10-08
 
 ### Added
